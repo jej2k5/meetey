@@ -63,6 +63,7 @@
     "mcp-server/legacy-reconstruction.js",
     "mcp-server/evidence.js",
     "mcp-server/evidence.d.ts",
+    "mcp-server/typed-evidence.js",
     "mcp-server/retrieval.js",
     "mcp-server/reasoning.js",
     "mcp-server/meeting-mission.js",
